@@ -35,7 +35,7 @@
                <name xml:id="name-oev1vq">Verovio</name>
                <p xml:id="p-48g9xi">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="amj2fll2" enddate="2026-11-30T17:28:24" startdate="2026-11-01T17:31:43" version="1.6.4">
+            <application xml:id="amj2fll2" enddate="2026-11-30T17:47:33" startdate="2026-11-01T17:31:43" version="1.6.4">
                <name xml:id="nsywyco1">mei-friend</name>
                <p xml:id="pnpwe39">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -474,11 +474,8 @@
                                  <rest xml:id="rlvqa8s" dur="4"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="tgx8sea" midi.bpm="144" place="above" staff="1" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="tgx8sea" midi.bpm="240" place="above" staff="1 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="r4lo7z7" fontsize="130.00%" fontweight="bold">Allegro Vivace</rend>
-                           </tempo>
-                           <tempo xml:id="tmpywl2" midi.bpm="144" place="above" staff="15" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="ro88e9z" fontsize="130.00%" fontweight="bold">Allegro Vivace</rend>
                            </tempo>
                            <dynam xml:id="dfi9ywj" place="below" staff="1" tstamp="1.000000" val="88">f</dynam>
                            <dynam xml:id="dz8nksj" place="below" staff="2" tstamp="1.000000" val="88">f</dynam>
@@ -3684,11 +3681,8 @@
                                  <mRest xml:id="mxv2w0i"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="twc9lts" midi.bpm="116" place="above" staff="1" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="twc9lts" midi.bpm="160" place="above" staff="1 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="reiouv1" fontsize="130.00%" fontweight="bold">Allegretto</rend>
-                           </tempo>
-                           <tempo xml:id="tj9x1na" midi.bpm="116" place="above" staff="15" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="rwirf6i" fontsize="130.00%" fontweight="bold">Allegretto</rend>
                            </tempo>
                            <dynam xml:id="d3buc26" place="below" staff="5" tstamp="1.000000" val="36">pp</dynam>
                            <slur xml:id="sohlq31" curvedir="above" endid="#nz6vu5g" startid="#ngluhzr"/>
@@ -7268,10 +7262,7 @@
                               </layer>
                            </staff>
                            <dynam xml:id="dsgyx3" place="below" staff="1" tstamp="1.000000" val="88">f</dynam>
-                           <tempo xml:id="t5qr9bc" midi.bpm="144" place="above" staff="1" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="rnbzsed" fontsize="130.00%" fontweight="bold">Tempo I</rend>
-                           </tempo>
-                           <tempo xml:id="t1qubmnj" midi.bpm="144" place="above" staff="15" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="t1qubmnj" midi.bpm="240" place="above" staff="1 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="r3zupj1" fontsize="130.00%" fontweight="bold">Tempo I</rend>
                            </tempo>
                            <dynam xml:id="dikv1s0" place="below" staff="2" tstamp="1.000000" val="96">f</dynam>
@@ -8786,10 +8777,7 @@
                                  <mRest xml:id="mwhna29"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="texltsb" midi.bpm="52" place="above" staff="1" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="rnfea2q" fontsize="130.00%" fontweight="bold">Lento</rend>
-                           </tempo>
-                           <tempo xml:id="t1linv2d" midi.bpm="52" place="above" staff="15" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="t1linv2d" midi.bpm="52" place="above" staff="1 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="r1djw5z5" fontsize="130.00%" fontweight="bold">Lento</rend>
                            </tempo>
                            <dynam xml:id="dv5ie1k" place="below" staff="1" tstamp="2.000000" val="49">p</dynam>
@@ -9502,11 +9490,8 @@
                                  <mRest xml:id="ma31e5g"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="twlqgx4" midi.bpm="116" place="above" staff="3" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="twlqgx4" midi.bpm="116" place="above" staff="3 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="rj1cv4z" fontsize="130.00%" fontweight="bold">Allegretto</rend>
-                           </tempo>
-                           <tempo xml:id="t1so3mgs" midi.bpm="116" place="above" staff="15" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="r1dvr4zv" fontsize="130.00%" fontweight="bold">Allegretto</rend>
                            </tempo>
                            <dir xml:id="dx2dqg5" place="above" staff="5" tstamp="1.000000">
                               <rend xml:id="rmh3stl" fontstyle="normal">1.</rend>
@@ -12961,12 +12946,9 @@
                               </layer>
                            </staff>
                            <dynam xml:id="dilxrjo" place="below" staff="1" tstamp="1.000000" val="112">fz</dynam>
-                           <dir xml:id="d1j48ek" place="above" staff="1" tstamp="1.000000">
+                           <tempo xml:id="d1j48ek"  midi.bpm="96" place="above" staff="1 15" tstamp="1.000000">
                               <rend xml:id="rdanj9r" fontsize="130.00%" fontstyle="normal" fontweight="bold">Allegretto</rend>
-                           </dir>
-                           <dir xml:id="d6ikqvt" place="above" staff="15" tstamp="1.000000">
-                              <rend xml:id="r1rks54m" fontsize="130.00%" fontstyle="normal" fontweight="bold">Allegretto</rend>
-                           </dir>
+                           </tempo>
                            <dynam xml:id="dooigzu" place="below" staff="2" tstamp="1.750000" val="96">f</dynam>
                            <dynam xml:id="dsolka8" place="below" staff="3" tstamp="1.000000" val="112" vgrp="7">fz</dynam>
                            <dynam xml:id="dhwtbyg" place="below" staff="3" tstamp="1.750000" val="96" vgrp="7">f</dynam>
@@ -17166,7 +17148,7 @@
                            <staff xml:id="s8koho8" n="15">
                               <layer xml:id="lrakpqc" n="1">
                                  <beam xml:id="bz10mab">
-                                     <note xml:id="niwf6e2" dur="8" oct="5" pname="b" stem.dir="down"/>
+                                    <note xml:id="niwf6e2" dur="8" oct="5" pname="b" stem.dir="down"/>
                                     <note xml:id="n9rnv2i" dur="8" oct="5" pname="d" stem.dir="down">
                                        <accid xml:id="ay3vxpr1" accid="s"/>
                                     </note>
@@ -21563,11 +21545,8 @@
                                  <rest xml:id="rs5kxd9" dur="4"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="ttegts9" midi.bpm="176" place="above" staff="3" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="ttegts9" midi.bpm="184" place="above" staff="3 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="rrhtwof" fontsize="130.00%" fontweight="bold">Tempo di Valse (nicht zu schnell)</rend>
-                           </tempo>
-                           <tempo xml:id="t171gtzc" midi.bpm="176" place="above" staff="15" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="rlg8v76" fontsize="130.00%" fontweight="bold">Tempo di Valse (nicht zu schnell)</rend>
                            </tempo>
                            <dynam xml:id="dgx4gjm" place="below" staff="15" tstamp="1.000000" val="33" vgrp="1">pp</dynam>
                            <supplied xml:id="s1i878e7" resp="#Matthaeus_Pescoller">
@@ -32757,11 +32736,8 @@
                                  </beam>
                               </layer>
                            </staff>
-                           <tempo xml:id="tedul0q" midi.bpm="144" place="above" staff="1" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="tedul0q" midi.bpm="144" place="above" staff="1 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="r1fmhe4" fontsize="130.00%" fontweight="bold">Allegro</rend>
-                           </tempo>
-                           <tempo xml:id="ti3ke2i" midi.bpm="144" place="above" staff="15" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="rof6qme" fontsize="130.00%" fontweight="bold">Allegro</rend>
                            </tempo>
                            <dynam xml:id="d4kodie" place="below" staff="1" tstamp="1.500000" val="96">f</dynam>
                            <dynam xml:id="dfc8nh5" place="below" staff="2" tstamp="1.500000" val="96">f</dynam>
@@ -36286,11 +36262,8 @@
                                  <mRest xml:id="m91qdlb"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="t8n548j" midi.bpm="92" place="above" staff="3" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="t8n548j" midi.bpm="92" place="above" staff="3 16" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="r41u56w" fontsize="130.00%" fontweight="bold">Andante</rend>
-                           </tempo>
-                           <tempo xml:id="tl7mib2" midi.bpm="92" place="above" staff="16" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="r11dkx4w" fontsize="130.00%" fontweight="bold">Andante</rend>
                            </tempo>
                            <dynam xml:id="drsuvpp" place="below" staff="3" tstamp="3.500000" val="49">p</dynam>
                            <dir xml:id="dz813fh" place="above" staff="3" tstamp="3.500000">
@@ -40431,10 +40404,7 @@
                                  <mRest xml:id="mc3j3u6"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="t62v30p" midi.bpm="144" place="above" staff="1" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="r520fhl" fontsize="130.00%" fontweight="bold">Allegro moderato</rend>
-                           </tempo>
-                           <tempo xml:id="t20gvkw" midi.bpm="144" place="above" staff="15" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="t20gvkw" midi.bpm="138" place="above" staff="1 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="rk12xh0" fontsize="130.00%" fontweight="bold">Allegro moderato</rend>
                            </tempo>
                            <tie xml:id="tie-0000000097555997" endid="#ndqp6cu" startid="#nyqzv2l"/>
@@ -51405,11 +51375,8 @@
                                  <rest xml:id="rpi6n6x" dur="8"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="tcbkit8" midi.bpm="114" place="above" staff="1" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="tcbkit8" midi.bpm="114" place="above" staff="1 16" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="rux32ko" fontsize="130.00%" fontweight="bold">Tempo ritenuto</rend>
-                           </tempo>
-                           <tempo xml:id="t12ds5am" midi.bpm="114" place="above" staff="16" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="rum2ddt" fontsize="130.00%" fontweight="bold">Tempo ritenuto</rend>
                            </tempo>
                            <dynam xml:id="d6cdco9" place="below" staff="16" tstamp="1.500000" val="49">p</dynam>
                            <dynam xml:id="dcb6i4r" place="below" staff="17" tstamp="1.500000" val="49">p</dynam>
@@ -56667,6 +56634,9 @@
                            <dynam xml:id="de28j8m" place="below" staff="16" tstamp="1.000000" val="33" vgrp="2">pp</dynam>
                            <dynam xml:id="di9dc26" place="below" staff="17" tstamp="1.000000" val="33" vgrp="4">pp</dynam>
                            <dynam xml:id="da0joc6" place="below" staff="18" tstamp="1.000000" val="33" vgrp="1">pp</dynam>
+                           <tempo xml:id="tnvurkf1" staff="15" startid="#nkig528" midi.bpm="180">
+                              <rend fontweight="bold">Tempo di Valse</rend>
+                           </tempo>
                         </measure>
                         <measure xml:id="mcqza8" n="317">
                            <staff xml:id="s4sm9i2" n="1">
@@ -62932,7 +62902,7 @@
                                  <rest xml:id="rm4lr11" dur="4"/>
                                  <chord xml:id="c2l0y9v" dur="4" stem.dir="down">
                                     <artic xml:id="a2b5m9x" artic="stacc"/>
-                                    <note xml:id="ngxhf5b" oct="5" pname="c"/>
+                                    <note xml:id="ngxhf5b" oct="5" pname="d"/>
                                     <note xml:id="nizowce" oct="5" pname="g"/>
                                  </chord>
                               </layer>
@@ -62993,7 +62963,7 @@
                                  <chord xml:id="cgj7apj" dur="4" stem.dir="up">
                                     <artic xml:id="auyvhca" artic="stacc"/>
                                     <note xml:id="n78zd5z" accid.ges="s" oct="4" pname="d"/>
-                                    <note xml:id="nmbsbr5" oct="4" pname="a"/>
+                                    <note xml:id="nmbsbr5" oct="4" pname="b"/>
                                  </chord>
                               </layer>
                            </staff>
@@ -63360,11 +63330,8 @@
                                  <rest xml:id="rtbazkv" dur="4"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="t4zjmfp" midi.bpm="114" place="above" staff="1" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="t4zjmfp" midi.bpm="144" place="above" staff="1 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="rhqj8ta" fontsize="130.00%" fontweight="bold">Allegro moderato</rend>
-                           </tempo>
-                           <tempo xml:id="t1anb9h7" midi.bpm="114" place="above" staff="15" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="r1i8v8k" fontsize="130.00%" fontweight="bold">Allegro moderato</rend>
                            </tempo>
                            <reh xml:id="rhbi1ox2" staff="1 6 15" tstamp="0">
                               <rend xml:id="rfckqn71" fontsize="150%" fontweight="bold" rend="box">6</rend>
@@ -71661,11 +71628,8 @@
                                  <note xml:id="ngjbkmn" dur="8" oct="3" pname="g" stem.dir="down"/>
                               </layer>
                            </staff>
-                           <tempo xml:id="t3ajbnc" midi.bpm="114" place="above" staff="1" tstamp="1.000000" xml:lang="it">
+                           <tempo xml:id="t3ajbnc" midi.bpm="160" place="above" staff="1 15" tstamp="1.000000" xml:lang="it">
                               <rend xml:id="rqr91i7" fontsize="130.00%" fontweight="bold">Più vivo</rend>
-                           </tempo>
-                           <tempo xml:id="t1pd9wuh" midi.bpm="114" place="above" staff="15" tstamp="1.000000" xml:lang="it">
-                              <rend xml:id="rowla8b" fontsize="130.00%" fontweight="bold">Più vivo</rend>
                            </tempo>
                            <dynam xml:id="d9in9ql" place="below" staff="1" tstamp="1.000000" val="96">f</dynam>
                            <dynam xml:id="ddulgql" place="below" staff="2" tstamp="1.000000" val="96">f</dynam>
