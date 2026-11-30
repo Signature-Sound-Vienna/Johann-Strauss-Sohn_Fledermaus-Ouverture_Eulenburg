@@ -35,7 +35,7 @@
                <name xml:id="name-oev1vq">Verovio</name>
                <p xml:id="p-48g9xi">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="amj2fll2" enddate="2026-11-30T17:06:00" startdate="2026-11-01T17:31:43" version="1.6.4">
+            <application xml:id="amj2fll2" enddate="2026-11-30T17:21:29" startdate="2026-11-01T17:31:43" version="1.6.4">
                <name xml:id="nsywyco1">mei-friend</name>
                <p xml:id="pnpwe39">First edit by mei-friend 1.4.2.</p>
             </application>
@@ -52105,7 +52105,7 @@
                               <layer xml:id="l2pnx3x" n="1">
                                  <rest xml:id="rfjkvda" dur="4"/>
                                  <beam xml:id="bv0ua4z">
-                                    <note xml:id="nllfu6x" dur="16" oct="5" pname="e" stem.dir="down"/>
+                                    <note xml:id="nllfu6x" accid.ges="s" dur="16" oct="5" pname="f" stem.dir="down"/>
                                     <note xml:id="ntk0mpa" dur="16" oct="5" pname="a" stem.dir="down"/>
                                     <note xml:id="nq8e5w7" accid.ges="s" dur="16" oct="6" pname="c" stem.dir="down"/>
                                     <note xml:id="nt2qopl" dur="16" oct="6" pname="e" stem.dir="down"/>
