@@ -66065,7 +66065,7 @@
                               <layer xml:id="l1nbly4" n="1">
                                  <beam xml:id="bvi3bpv">
                                     <chord xml:id="c7znkyd" dur="8" stem.dir="up">
-                                       <note xml:id="nlm863b" accid.ges="s" oct="2" pname="f">
+                                       <note xml:id="nlm863b" oct="2" pname="f">
                                           <accid xml:id="a1ghhxn2" accid="n"/>
                                        </note>
                                        <note xml:id="npud4x3" oct="3" pname="f">
@@ -66073,15 +66073,15 @@
                                        </note>
                                     </chord>
                                     <chord xml:id="c9tfn01" dur="8" stem.dir="up">
-                                       <note xml:id="nwgty7d" accid.ges="s" oct="2" pname="f"/>
+                                       <note xml:id="nwgty7d" accid.ges="n" oct="2" pname="f"/>
                                        <note xml:id="n2e4yrf" oct="3" pname="f"/>
                                     </chord>
                                     <chord xml:id="c53bo6d" dur="8" stem.dir="up">
-                                       <note xml:id="n3gxo3i" accid.ges="s" oct="2" pname="f"/>
+                                       <note xml:id="n3gxo3i" accid.ges="n" oct="2" pname="f"/>
                                        <note xml:id="n39s1yk" oct="3" pname="f"/>
                                     </chord>
                                     <chord xml:id="cbp2sap" dur="8" stem.dir="up">
-                                       <note xml:id="n9cthd4" accid.ges="s" oct="2" pname="f"/>
+                                       <note xml:id="n9cthd4" accid.ges="n" oct="2" pname="f"/>
                                        <note xml:id="n64hqj2" oct="3" pname="f"/>
                                     </chord>
                                  </beam>
